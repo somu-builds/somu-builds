@@ -14,8 +14,8 @@ I'm a developer from West Bengal, India, focused on practical automation — too
 ## Featured work
 
 - **[Token-Aware Check Scheduler](https://github.com/atrajit-sarkar/super-muse/pull/6)** — a Super Muse plugin that paces a background agent check against a weekly allowance: fast while budget lasts, slower near the limit, back to fast after reset
-- **[pdf-to-jpeg-converter](https://github.com/Somu6969/pdf-to-jpeg-converter)** — converts PDF pages to JPEG images in sequential order
-- **[adaptive-sleep](https://github.com/Somu6969/adaptive-sleep)** & **[break-reminder](https://github.com/Somu6969/break-reminder)** — small Python utilities for healthier screen habits
+- **[pdf-to-jpeg-converter](https://github.com/somu-builds/pdf-to-jpeg-converter)** — converts PDF pages to JPEG images in sequential order
+- **[adaptive-sleep](https://github.com/somu-builds/adaptive-sleep)** & **[break-reminder](https://github.com/somu-builds/break-reminder)** — small Python utilities for healthier screen habits
 
 ## Tech I use
 
